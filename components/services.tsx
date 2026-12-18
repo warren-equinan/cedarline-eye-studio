@@ -1,5 +1,5 @@
-import { services } from "../lib/catalog";
 import styles from "./services.module.css";
+import { ServiceDiscovery } from "./service-discovery";
 
 export function Services() {
   return (
@@ -12,16 +12,7 @@ export function Services() {
           </div>
           <p>Find the right appointment for what you need today.</p>
         </div>
-        <div className={styles.grid}>
-          {services.map((service) => (
-            <article className={styles.card} key={service.id}>
-              <p className={styles.category}>{service.category}</p>
-              <h3>{service.title}</h3>
-              <p>{service.summary}</p>
-              <span className={styles.duration}>{service.minutes} min</span>
-            </article>
-          ))}
-        </div>
+        <ServiceDiscovery />
       </div>
     </section>
   );
