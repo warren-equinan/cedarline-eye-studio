@@ -36,6 +36,12 @@ export type PreferenceStorage = {
 
 export const emptyPreferences: PlannerPreferences = { day: null, period: null, checked: [] };
 
+export function isEmptyPreferences(preferences: PlannerPreferences): boolean {
+  return (
+    preferences.day === null && preferences.period === null && preferences.checked.length === 0
+  );
+}
+
 function asDayId(value: unknown): DayId | null {
   const day = weeklyHours.find((candidate) => candidate.id === value);
   return day !== undefined && isDayOpen(day.id) ? day.id : null;

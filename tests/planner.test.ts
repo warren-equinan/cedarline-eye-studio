@@ -8,6 +8,7 @@ import {
   clearPreferences,
   emptyPreferences,
   getProgress,
+  isEmptyPreferences,
   loadPreferences,
   parseStoredPreferences,
   savePreferences,
@@ -50,6 +51,14 @@ const throwingStorage: PreferenceStorage = {
 describe("emptyPreferences", () => {
   it("has no day, no period and nothing checked", () => {
     assert.deepEqual(emptyPreferences, { day: null, period: null, checked: [] });
+  });
+});
+
+describe("isEmptyPreferences", () => {
+  it("is true only when nothing is chosen", () => {
+    assert.equal(isEmptyPreferences(emptyPreferences), true);
+    assert.equal(isEmptyPreferences(selectDay(emptyPreferences, "monday")), false);
+    assert.equal(isEmptyPreferences(toggleChecked(emptyPreferences, 0)), false);
   });
 });
 
