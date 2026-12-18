@@ -8,4 +8,39 @@
 .card p { color: var(--muted); }
 .category { font-size: .72rem; letter-spacing: .10em; text-transform: uppercase; font-weight: 700; }
 .duration { margin-top: auto; padding: 3px 10px; font-size: .82rem; border-radius: 4px; background: var(--light-green); color: var(--green); }
-@media (max-width: 820px) { .intro { align-items: start; flex-direction: column; } .grid { grid-template-columns: 1fr; } .card { min-height: 180px; } }
+.controls { display: grid; grid-template-columns: auto minmax(0, 1fr) minmax(0, 220px); gap: 16px 24px; align-items: end; margin-bottom: 18px; }
+.field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.label { font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: var(--green); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.filter { min-height: 44px; padding: 8px 18px; border-radius: 6px; border: 1px solid var(--green); background: transparent; color: var(--green); font-weight: 700; font-size: .92rem; cursor: pointer; }
+.filter:hover { background: var(--light-green); color: var(--ink); }
+.filter[aria-pressed="true"] { background: var(--green); color: #fff; }
+.input, .select { width: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); color: var(--ink); }
+.input:focus-visible, .select:focus-visible, .filter:focus-visible, .resetButton:focus-visible, .textButton:focus-visible, .planLink:focus-visible { outline: 3px solid #7953bd; outline-offset: 3px; }
+.count { margin: 0 0 18px; color: var(--muted); font-weight: 700; }
+.empty { background: var(--paper); border: 1px dashed var(--green); border-radius: 8px; padding: 36px 26px; text-align: center; }
+.empty p { color: var(--muted); margin-bottom: 18px; }
+.resetButton { min-height: 44px; padding: 10px 22px; border-radius: 6px; border: 1px solid transparent; background: var(--green); color: #fff; font-weight: 700; cursor: pointer; }
+.resetButton:hover { background: #1d4134; }
+.actions { display: flex; flex-direction: column; gap: 4px; align-items: start; margin-top: 14px; width: 100%; }
+.planLink { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 700; text-underline-offset: 3px; }
+.planLink:hover { color: var(--ink); }
+.compareLabel { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; font-size: .9rem; }
+.compareLabel input { width: 22px; height: 22px; flex: none; accent-color: var(--green); cursor: pointer; }
+.compareLabel input:disabled { cursor: not-allowed; }
+.compareLabel input:disabled + span { color: var(--muted); }
+.compareLabel input:focus-visible { outline: 3px solid #7953bd; outline-offset: 3px; }
+.compare { background: var(--light-green); border: 1px solid var(--line); border-radius: 8px; padding: 22px 26px; margin-bottom: 16px; }
+.compareHead { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.compareHead h3 { font: 22px/1.2 Georgia, serif; margin: 0; }
+.textButton { min-height: 44px; padding: 8px 12px; border: 0; background: transparent; color: var(--green); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.compareMessage { margin: 6px 0 0; padding: 8px 12px; border-left: 4px solid var(--green); background: var(--paper); color: var(--ink); font-weight: 700; }
+.compareHint { margin: 6px 0 0; color: var(--muted); }
+.compareList { list-style: none; padding: 0; margin: 14px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.compareItem { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; align-items: start; }
+.compareItem h4 { font: 20px/1.2 Georgia, serif; margin: 0 0 8px; }
+.compareItem p { color: var(--muted); }
+.compareItem .duration { margin-top: 4px; }
+@media (max-width: 820px) { .intro { align-items: start; flex-direction: column; } .grid { grid-template-columns: 1fr; } .card { min-height: 180px; } .controls { grid-template-columns: minmax(0, 1fr) minmax(0, 220px); } .field:first-child { grid-column: 1 / -1; } }
+@media (max-width: 640px) { .controls { grid-template-columns: 1fr; } .compareList { grid-template-columns: 1fr; } .compare { padding: 18px 20px; } }
+@media (max-width: 420px) { .card { padding: 20px; } .filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); } .filter { padding-inline: 8px; } .compareHead { align-items: start; flex-direction: column; gap: 0; } .empty { padding: 28px 18px; } }

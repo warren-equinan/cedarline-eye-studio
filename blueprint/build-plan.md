@@ -20,3 +20,4 @@ Replace these examples with your own features:
 
 - [ ] 1. **Feature one** - description
 - [ ] 2. **Feature two** - description
+- [x] 3. **CE-204: CE-204 — Interactive Service Discovery and Visit Planning** - Turn the static homepage service cards and preparation information into two cooperating interactive sections.
