@@ -1,0 +1,15 @@
+.hero { display: grid; grid-template-columns: 1.12fr .88fr; gap: 64px; align-items: center; padding-block: 64px; }
+.copy { padding-block: 28px; }
+.copy h1 { font-size: clamp(3rem, 6vw, 5.3rem); letter-spacing: -.065em; line-height: .99; margin: 20px 0 24px; max-width: 680px; }
+.description { color: var(--muted); font-size: 1.1rem; max-width: 460px; margin-bottom: 30px; }
+.actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.panel { position: relative; min-height: 440px; overflow: hidden; border-radius: 8px; background: var(--green); color: #fff; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; isolation: isolate; }
+.panelTop { font-size: .72rem; letter-spacing: .18em; font-weight: 700; }
+.pattern { position: absolute; width: 320px; height: 320px; top: 44%; left: 55%; transform: translate(-50%, -50%); z-index: -1; opacity: .75; }
+.pattern span { position: absolute; inset: 12px; border: 1px solid var(--accent); border-radius: 50%; }
+.pattern span:nth-child(2) { transform: rotate(42deg) scaleX(.48); background: #bcda941a; }
+.pattern span:nth-child(3) { transform: rotate(-42deg) scaleX(.48); background: #bcda941a; }
+.panelCopy { margin-top: 240px; }
+.panelCopy strong { display: block; font: 2rem/1.1 Georgia, serif; margin-bottom: 10px; }
+.panelCopy p { max-width: 280px; margin-bottom: 0; color: #e1ebdd; }
+@media (max-width: 820px) { .hero { grid-template-columns: 1fr; gap: 22px; padding-block: 36px; } .panel { min-height: 330px; } .panelCopy { margin-top: 170px; } .pattern { width: 250px; height: 250px; } }
