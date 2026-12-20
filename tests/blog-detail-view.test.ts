@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { createElement } from "react";
+import { Children, createElement, isValidElement, type ReactElement, type ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { getAllArticles, getAllSlugs, getArticleBySlug } from "../lib/blog/logic/articles.ts";
 import { formatPublishedDate, formatReadingTime, getCategoryLabel } from "../lib/blog/logic/format.ts";
@@ -14,7 +14,7 @@ const { TableOfContents } = await import("../components/blog/detail/table-of-con
 const { ReadingProgress } = await import("../components/blog/detail/reading-progress.tsx");
 const { RelatedArticles } = await import("../components/blog/detail/related-articles.tsx");
 const { ArticleHeader } = await import("../components/blog/detail/article-header.tsx");
-const { ArticleDetailView } = await import("../components/blog/detail/article-detail-view.tsx");
+const { ArticleDetailView, ARTICLE_CONTENT_ID } = await import("../components/blog/detail/article-detail-view.tsx");
 const { default: NotFound } = await import("../app/blog/[slug]/not-found.tsx");
 
 function escapeHtml(text: string): string {
@@ -23,6 +23,22 @@ function escapeHtml(text: string): string {
 
 function countOf(html: string, pattern: RegExp): number {
   return [...html.matchAll(pattern)].length;
+}
+
+// Collects every React element in an unrendered element tree that matches the predicate.
+function findElements(node: ReactNode, matches: (element: ReactElement) => boolean): ReactElement[] {
+  const found: ReactElement[] = [];
+  Children.forEach(node, (child) => {
+    if (!isValidElement(child)) {
+      return;
+    }
+    if (matches(child)) {
+      found.push(child);
+    }
+    const children = (child.props as { children?: ReactNode }).children;
+    found.push(...findElements(children, matches));
+  });
+  return found;
 }
 
 const article = getAllArticles()[0];
@@ -205,9 +221,20 @@ describe("ArticleDetailView", () => {
   });
 
   it("measures the article element the progress bar targets", () => {
-    const target = html.match(/id="(article-content)"/);
-    assert.ok(target !== null);
-    assert.ok(html.includes("<article"));
+    // The id is on the <article> opening tag itself, and it is the only element with that id.
+    const articleTag = html.match(/<article\b[^>]*>/);
+    assert.ok(articleTag !== null);
+    assert.ok(new RegExp(`\\sid="${ARTICLE_CONTENT_ID}"`).test(articleTag[0]), articleTag[0]);
+    assert.equal(countOf(html, new RegExp(`\\sid="${ARTICLE_CONTENT_ID}"`, "g")), 1);
+
+    // The ReadingProgress element rendered by the view receives that same id as its targetId.
+    const tree = ArticleDetailView({ article });
+    const progress = findElements(tree, (element) => element.type === ReadingProgress);
+    assert.equal(progress.length, 1);
+    assert.equal((progress[0].props as { targetId: string }).targetId, ARTICLE_CONTENT_ID);
+    const articles = findElements(tree, (element) => element.type === "article");
+    assert.equal(articles.length, 1);
+    assert.equal((articles[0].props as { id?: string }).id, ARTICLE_CONTENT_ID);
   });
 
   it("does not use raw HTML injection", () => {
