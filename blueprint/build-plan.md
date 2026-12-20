@@ -19,3 +19,4 @@ Start with your first real slice of functionality.
 - [x] 3. **CE-204: CE-204 — Interactive Service Discovery and Visit Planning** - Turn the static homepage service cards and preparation information into two cooperating interactive sections.
 - [ ] 4. **CE-205: Refresh homepage hero copy** - Change only the hero heading and supporting description to the supplied text (`ticket/CE-205.md`).
 - [ ] 5. **CE-206: Improve footer navigation** - Add a "Back to top" footer link and update the footer tagline (`ticket/CE-206.md`).
+- [ ] 6. **CE-207: CE-207 — Resources & Blog Centre** - Give visitors a Resources & Blog Centre: a `/blog` landing page with featured, latest and popular articles and a searchable, filterable...
