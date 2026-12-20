@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" preserveAspectRatio="xMidYMid slice">
+<rect x="0" y="0" width="1200" height="630" fill="#f8f6f0" />
+<circle cx="450" cy="315" r="230" fill="#2d5748" opacity="0.55"/>
+<circle cx="750" cy="315" r="230" fill="#bcda94" opacity="0.75"/>
+<circle cx="600" cy="315" r="120" fill="#20342e" opacity="0.35"/>
+<circle cx="450" cy="315" r="230" fill="none" stroke="#20342e" stroke-width="8" />
+<circle cx="750" cy="315" r="230" fill="none" stroke="#53645d" stroke-width="8" />
+<circle cx="600" cy="315" r="60" fill="none" stroke="#fffefa" stroke-width="8" />
+</svg>

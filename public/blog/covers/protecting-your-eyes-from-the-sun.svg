@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" preserveAspectRatio="xMidYMid slice">
+<rect x="0" y="0" width="1200" height="630" fill="#f8f6f0" />
+<circle cx="600" cy="300" r="190" fill="#bcda94" />
+<circle cx="600" cy="300" r="130" fill="#fffefa" />
+<path d="M830.0 300.0 L900.0 300.0" fill="none" stroke="#53645d" stroke-width="12" stroke-linecap="round" />
+<path d="M812.5 388.0 L877.2 414.8" fill="none" stroke="#2d5748" stroke-width="12" stroke-linecap="round" />
+<path d="M762.6 462.6 L812.1 512.1" fill="none" stroke="#53645d" stroke-width="12" stroke-linecap="round" />
+<path d="M688.0 512.5 L714.8 577.2" fill="none" stroke="#2d5748" stroke-width="12" stroke-linecap="round" />
+<path d="M600.0 530.0 L600.0 600.0" fill="none" stroke="#53645d" stroke-width="12" stroke-linecap="round" />
+<path d="M512.0 512.5 L485.2 577.2" fill="none" stroke="#2d5748" stroke-width="12" stroke-linecap="round" />
+<path d="M437.4 462.6 L387.9 512.1" fill="none" stroke="#53645d" stroke-width="12" stroke-linecap="round" />
+<path d="M387.5 388.0 L322.8 414.8" fill="none" stroke="#2d5748" stroke-width="12" stroke-linecap="round" />
+<path d="M370.0 300.0 L300.0 300.0" fill="none" stroke="#53645d" stroke-width="12" stroke-linecap="round" />
+<path d="M387.5 212.0 L322.8 185.2" fill="none" stroke="#2d5748" stroke-width="12" stroke-linecap="round" />
+<path d="M437.4 137.4 L387.9 87.9" fill="none" stroke="#53645d" stroke-width="12" stroke-linecap="round" />
+<path d="M512.0 87.5 L485.2 22.8" fill="none" stroke="#2d5748" stroke-width="12" stroke-linecap="round" />
+<path d="M600.0 70.0 L600.0 0.0" fill="none" stroke="#53645d" stroke-width="12" stroke-linecap="round" />
+<path d="M688.0 87.5 L714.8 22.8" fill="none" stroke="#2d5748" stroke-width="12" stroke-linecap="round" />
+<path d="M762.6 137.4 L812.1 87.9" fill="none" stroke="#53645d" stroke-width="12" stroke-linecap="round" />
+<path d="M812.5 212.0 L877.2 185.2" fill="none" stroke="#2d5748" stroke-width="12" stroke-linecap="round" />
+<path d="M0 630 L0 520 Q300 420 600 540 T1200 500 L1200 630 Z" fill="#2d5748" />
+<path d="M0 630 L0 580 Q400 520 800 590 T1200 570 L1200 630 Z" fill="#20342e" />
+</svg>

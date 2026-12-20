@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" preserveAspectRatio="xMidYMid slice">
+<rect x="0" y="0" width="1200" height="630" fill="#20342e" />
+<path d="M0 120 Q300 260 600 120 T1200 140" fill="none" stroke="#53645d" stroke-width="8" stroke-linecap="round" />
+<path d="M0 60 Q300 180 600 60 T1200 80" fill="none" stroke="#2d5748" stroke-width="8" stroke-linecap="round" />
+<path d="M150 78 L150 148" fill="none" stroke="#53645d" stroke-width="5" stroke-linecap="round" />
+<circle cx="150" cy="200" r="52" fill="#bcda94" />
+<circle cx="150" cy="200" r="38" fill="none" stroke="#2d5748" stroke-width="5" />
+<path d="M330 111 L330 181" fill="none" stroke="#53645d" stroke-width="5" stroke-linecap="round" />
+<circle cx="330" cy="245" r="64" fill="#fffefa" />
+<circle cx="330" cy="245" r="50" fill="none" stroke="#2d5748" stroke-width="5" />
+<path d="M520 72 L520 142" fill="none" stroke="#53645d" stroke-width="5" stroke-linecap="round" />
+<circle cx="520" cy="190" r="48" fill="#e4ebde" />
+<circle cx="520" cy="190" r="34" fill="none" stroke="#2d5748" stroke-width="5" />
+<path d="M700 37 L700 107" fill="none" stroke="#53645d" stroke-width="5" stroke-linecap="round" />
+<circle cx="700" cy="165" r="58" fill="#bcda94" />
+<circle cx="700" cy="165" r="44" fill="none" stroke="#2d5748" stroke-width="5" />
+<path d="M880 79 L880 149" fill="none" stroke="#53645d" stroke-width="5" stroke-linecap="round" />
+<circle cx="880" cy="215" r="66" fill="#fffefa" />
+<circle cx="880" cy="215" r="52" fill="none" stroke="#2d5748" stroke-width="5" />
+<path d="M1060 50 L1060 120" fill="none" stroke="#53645d" stroke-width="5" stroke-linecap="round" />
+<circle cx="1060" cy="170" r="50" fill="#e4ebde" />
+<circle cx="1060" cy="170" r="36" fill="none" stroke="#2d5748" stroke-width="5" />
+<path d="M0 630 L0 500 Q300 440 600 520 T1200 480 L1200 630 Z" fill="#2d5748" />
+<path d="M0 630 L0 570 Q400 520 800 580 T1200 560 L1200 630 Z" fill="#53645d" />
+</svg>
