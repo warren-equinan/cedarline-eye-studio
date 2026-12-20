@@ -1,6 +1,6 @@
 # Cedarline Eye Studio - Project Overview
 
-<!-- blueprint:source-hash 08723a6ccb458c8c82b487b141a3b63e4a755d08551f35cd7ea9d1fccf5158d5 -->
+<!-- blueprint:source-hash 25ee18d864b9d4a41c21ac71f24737cf145e67e954a8ec8bae9d95e4ed18a70f -->
 
 > A fictional neighborhood eye-care studio website that presents eye exam and eyewear services and helps a visitor prepare for a visit, with no booking, patient data or external services.
 

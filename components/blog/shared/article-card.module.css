@@ -1,0 +1,12 @@
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.image { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; background: var(--light-green); }
+.body { display: flex; flex-direction: column; align-items: start; flex: 1; padding: 22px 24px 24px; min-width: 0; }
+.category { font-size: .72rem; letter-spacing: .10em; text-transform: uppercase; font-weight: 700; color: var(--green); margin-bottom: 8px; }
+.title { font: 22px/1.25 Georgia, 'Times New Roman', serif; margin: 0 0 10px; overflow-wrap: anywhere; }
+.title a { text-decoration: none; }
+.title a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.title a:focus-visible { outline: 3px solid #7953bd; outline-offset: 3px; }
+.summary { color: var(--muted); margin-bottom: 16px; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; width: 100%; margin-top: auto; }
+.facts { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--muted); font-size: .85rem; }
+@media (max-width: 420px) { .body { padding: 18px 18px 20px; } .title { font-size: 20px; } }
