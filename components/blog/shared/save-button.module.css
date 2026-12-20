@@ -1,0 +1,7 @@
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; min-width: 44px; padding: 8px 16px; border-radius: 6px; border: 1px solid var(--green); background: transparent; color: var(--green); font-weight: 700; font-size: .9rem; cursor: pointer; }
+.button:hover { background: var(--light-green); color: var(--ink); }
+.button[aria-pressed="true"] { background: var(--green); color: #fff; }
+.button[aria-pressed="true"]:hover { background: #1d4134; }
+.button:focus-visible { outline: 3px solid #7953bd; outline-offset: 3px; }
+.remove { border-color: var(--line); color: var(--muted); }
+.remove:hover { border-color: var(--green); }
