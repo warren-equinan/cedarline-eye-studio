@@ -9,43 +9,40 @@
 
 ## 1. Problem - What problem are we solving?
 
-Add the problem that this project solves and its main purpose
+Cedarline Eye Studio is a fictional neighborhood eye-care studio website, kept as a clean test repository for the ESSPI AI-Dev workflow (README). The site presents the studio's eye exam and eyewear services and helps a visitor compare services and prepare for a visit. It has no booking backend, patient data or external services (README).
 
 ## 2. Users - Who is this for?
 
-What kind of users are you focusing on? eg. new programmers, college students, single people
+Customers of the studio who want to discover and compare its services and plan a visit (the CE-204 ticket calls them "customers"). Developers using the repository to exercise the ESSPI workflow are a secondary audience (README).
 
 ## 3. Features - What does the MVP need?
 
-High level list of features. One line each, don't go into deep detail
+Shipped (CE-204, verified, archived in `blueprint/history/features/`):
+- Service discovery over the existing catalog of three services: category filter, search, sorting, match count, empty state with reset, compare up to two services, and a "Plan this visit" link on each card.
+- Visit planner: service selection kept in the `?service=<id>` URL parameter, preferred day and time period with closed days disabled, preparation checklist with progress, visit summary, reset, preferences remembered in the browser, and a notice that it is a planning tool and not a confirmed appointment.
+
+Documented but not yet built (tickets in `ticket/`): CE-205 hero copy refresh and CE-206 footer navigation. See `build-plan.md`.
 
 ## 4. Data - What are we storing?
 
-List of data that will be stored eg. users, products, stats
+No server-side data and no database. The service catalog, opening hours and preparation checklist are static TypeScript data (`lib/catalog.ts`, `lib/visit.ts`). The only stored data is the visitor's planning preferences (day, time period and checked checklist items) in the browser's `localStorage` under the versioned key `cedarline.visit-plan.v1` (`lib/planner.ts`). The selected service lives in the URL, not in storage. No personal or medical information is collected (CE-204).
 
 ## 5. Tech - What stack are we using?
 
-The stack this project will use eg. Next.js, Neon Postgres, ShadCN UI, Claude Haiku for content generation
+Next.js 16 (App Router) with React 19 and TypeScript 5.9, styled with CSS Modules and `app/globals.css`. Runtime dependencies are only `next`, `react` and `react-dom`. Tests use Node's built-in test runner (`node --test tests/*.test.ts`). Node 24 (`.nvmrc`; README minimum 22.18). Verify command: `npm run verify` (typecheck, tests, production build). The GitHub Actions workflow `Verify` (`.github/workflows/verify.yml`) runs `npm run verify` on pull requests and on pushes to `main`.
 
 ## 6. Monetize - How will this make money?
 
-Explain how you plan to make money. eg. Ads, memberships, etc
+Unspecified.
 
 ## 7. UI/UX - How should this look and feel?
 
-Describe the look and feel. Add examples if you want
+A light page background (`--page`) with deep green (`--green`) and soft green (`--accent`) accents, Georgia serif headings, Arial body text and a 1160px content container (`app/globals.css`). Interactive parts follow accessible and responsive design practices and preserve the existing visual design (CE-204).
 
 ## 8. Deployment - Where and how will this ship?
 
-Target host if known, such as Render or Vercel. Include app type, build command,
-start command or output directory, env vars by name, database or storage needs,
-workers or cron jobs, health check path, and domain notes if you know them.
+Unspecified.
 
 ## 9. Usage model and constraints (optional)
 
-Record only what is known and relevant: expected user count and approximate scale;
-local, internal, or internet-facing operation; trusted or adversarial users;
-single-tenant or multi-tenant use when applicable; required security, compliance,
-availability, or audit constraints; and explicit non-requirements. Leave this
-section unanswered when those facts are not established. Unknown does not mean
-enterprise, hostile, multi-tenant, or single-user.
+Established by the repository: a fictional demo site with no booking backend, no patient data and no external services (README). CE-204 additionally rules out real appointment booking, external API calls and unnecessary dependencies. Expected user count, availability and compliance needs are unspecified.
