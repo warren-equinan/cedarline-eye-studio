@@ -1,0 +1,10 @@
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.image { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; background: var(--light-green); }
+.body { display: flex; flex-direction: column; align-items: start; flex: 1; padding: 20px 22px 22px; min-width: 0; }
+.category { font-size: .72rem; letter-spacing: .10em; text-transform: uppercase; font-weight: 700; color: var(--green); }
+.title { font: 22px/1.25 Georgia, 'Times New Roman', serif; margin: 4px 0 6px; overflow-wrap: anywhere; }
+.title a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; text-decoration: none; }
+.title a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.facts { margin: 0; color: var(--muted); font-size: .9rem; }
+.price { margin: 4px 0 12px; font-weight: 700; font-size: 1.1rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: start; gap: 10px; width: 100%; margin-top: auto; padding-top: 18px; }

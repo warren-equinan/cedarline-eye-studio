@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<defs><pattern id="tortoise" width="44" height="44" patternUnits="userSpaceOnUse"><rect width="44" height="44" fill="#6b4223"/><circle cx="11" cy="12" r="9" fill="#3a2314"/><circle cx="31" cy="30" r="12" fill="#a8702f"/><circle cx="36" cy="7" r="6" fill="#2a190e"/></pattern></defs>
+<rect width="640" height="400" fill="#e4ebde"/>
+<ellipse cx="320" cy="322" rx="178" ry="12" fill="#20342e" opacity="0.1"/>
+<g fill="none" stroke="url(#tortoise)" stroke-width="19" stroke-linecap="round"><path d="M142 162.5Q112 156.5 98 188.5"/><path d="M498 162.5Q528 156.5 542 188.5"/></g>
+<g fill="#dbe8ea" fill-opacity="0.4" stroke="url(#tortoise)" stroke-width="16" stroke-linejoin="round"><circle cx="217" cy="200" r="75"/><circle cx="423" cy="200" r="75"/></g>
+<g fill="none" stroke="url(#tortoise)" stroke-width="14" stroke-linecap="round"><path d="M288 170Q320 144 352 170"/></g>
+<g fill="none" stroke="#fffefa" stroke-width="5" stroke-linecap="round" opacity="0.7"><path d="M179.5 185l25 -25"/><path d="M385.5 185l25 -25"/></g>
+</svg>
