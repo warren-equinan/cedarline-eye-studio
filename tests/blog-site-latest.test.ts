@@ -40,7 +40,7 @@ describe("Home page", () => {
   const order = [...main.matchAll(/<(\w+) \/>/g)].map((match) => match[1]);
 
   it("keeps the existing sections and adds the latest articles after the visit section", () => {
-    assert.deepEqual(order, ["Hero", "Services", "Visit", "LatestArticles"]);
+    assert.deepEqual(order, ["Hero", "Services", "FeaturedEyewear", "Visit", "LatestArticles"]);
   });
 
   it("imports the latest articles section", () => {

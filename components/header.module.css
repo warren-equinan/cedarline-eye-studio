@@ -5,11 +5,11 @@
 .mark { display: flex; align-items: center; position: relative; width: 37px; height: 25px; }
 .mark i { display: block; border: 2px solid var(--green); width: 19px; height: 23px; border-radius: 60% 35%; transform: rotate(20deg); }
 .mark i+i { margin-left: -2px; transform: rotate(-20deg); }
-.inner nav { display: flex; gap: 28px; font-size: .9rem; }
+.inner nav { display: flex; flex-wrap: wrap; gap: 28px; font-size: .9rem; }
 .inner nav a { text-decoration: none; }
 .inner nav a:hover { text-decoration: underline; }
 @media (max-width: 720px) {
  .inner { flex-wrap: wrap; gap: 14px; padding-block: 18px; }
- .inner nav { order: 3; width: 100%; gap: 20px; }
+ .inner nav { order: 3; width: 100%; gap: 10px 20px; }
  .inner>a:last-child { font-size: .78rem; padding: 9px 13px; min-height: 40px; }
 }

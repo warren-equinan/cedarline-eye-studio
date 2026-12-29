@@ -1,0 +1,25 @@
+.page { padding-block: 32px 72px; }
+.topLinks { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; margin-bottom: 24px; }
+.back { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 700; text-underline-offset: 3px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; align-items: start; }
+.image { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; background: var(--light-green); border: 1px solid var(--line); border-radius: 8px; }
+.info { min-width: 0; }
+.title { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.1; margin-bottom: 8px; overflow-wrap: anywhere; }
+.price { font-size: 1.35rem; font-weight: 700; margin-bottom: 12px; }
+.description { color: var(--muted); max-width: 60ch; }
+.colours { border: 0; margin: 24px 0 0; padding: 0; min-width: 0; }
+.legend { font-weight: 700; padding: 0; margin-bottom: 8px; }
+.options { display: flex; flex-wrap: wrap; gap: 8px; }
+.option { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 14px; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
+.option:has(input:checked) { border-color: var(--green); background: var(--light-green); }
+.option input { margin: 0; accent-color: var(--green); }
+.selected { margin: 8px 0 0; font-size: .9rem; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; align-items: start; gap: 10px; margin-block: 24px 32px; }
+.subheading { font-size: 1.6rem; margin-bottom: 12px; }
+.specifications { margin: 0; border-top: 1px solid var(--line); }
+.specifications div { display: flex; justify-content: space-between; gap: 16px; padding-block: 10px; border-bottom: 1px solid var(--line); }
+.specifications dt { color: var(--muted); }
+.specifications dd { margin: 0; font-weight: 700; text-align: right; }
+.related { margin-top: 64px; }
+.notFound { padding-block: 72px 96px; }
+@media (min-width: 961px) { .layout { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; } }
