@@ -1,0 +1,12 @@
+.list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.item { display: inline-flex; align-items: center; gap: 6px; font-size: .85rem; color: var(--muted); }
+.swatch { display: inline-block; flex: none; width: 16px; height: 16px; border-radius: 50%; border: 1px solid var(--muted); }
+.black { background: #222625; }
+.tortoise { background: radial-gradient(circle at 30% 30%, #3a2314 0 25%, transparent 26%), radial-gradient(circle at 70% 70%, #a8702f 0 35%, transparent 36%), #6b4223; }
+.crystal { background: linear-gradient(135deg, #fff, #9fb6bd); }
+.navy { background: #23395b; }
+.green { background: #3d6b4f; }
+.rose { background: #b9707c; }
+.gold { background: #b08d3c; }
+.silver { background: #b7bfc2; }
+.burgundy { background: #722f43; }

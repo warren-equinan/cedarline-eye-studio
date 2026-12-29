@@ -1,0 +1,14 @@
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; margin-bottom: 16px; }
+.toolbar p { margin: 0; }
+.clear, .remove { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 8px 16px; border-radius: 6px; border: 1px solid var(--green); background: transparent; color: var(--green); font-weight: 700; font-size: .9rem; cursor: pointer; }
+.clear:hover, .remove:hover { background: var(--light-green); color: var(--ink); }
+.hint { color: var(--muted); }
+/* The table scrolls inside this region so the page never scrolls sideways. */
+.scroll { max-width: 100%; min-width: 0; overflow-x: auto; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; }
+.table { width: 100%; border-collapse: collapse; text-align: left; }
+.table th, .table td { padding: 14px 16px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+.table td, .table thead th:not(:first-child) { min-width: 200px; }
+.table tbody tr:last-child th, .table tbody tr:last-child td { border-bottom: 0; }
+.table tbody th, .rowHeader { width: 140px; min-width: 110px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--green); }
+.image { display: block; width: 100%; max-width: 260px; height: auto; aspect-ratio: 8 / 5; background: var(--light-green); border-radius: 6px; }
+.name { display: flex; align-items: center; min-height: 44px; margin-block: 6px; font: 22px/1.25 Georgia, 'Times New Roman', serif; }

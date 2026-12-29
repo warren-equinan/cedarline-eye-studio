@@ -2,7 +2,7 @@
 .inner { display: flex; gap: 30px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
 .inner strong { font: 24px/1.2 Georgia, serif; }
 .inner p { color: var(--muted); font-size: .9rem; margin: 6px 0 0; }
-.inner nav { display: flex; gap: 20px; }
+.inner nav { display: flex; flex-wrap: wrap; gap: 10px 20px; }
 .inner nav a { text-decoration: none; font-size: .87rem; }
 .inner a:hover { text-decoration: underline; }
 .inner small { color: var(--muted); }

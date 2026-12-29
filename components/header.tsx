@@ -12,6 +12,7 @@ export function Header() {
         <nav aria-label="Main navigation">
           <a href="/#services">Services</a>
           <a href="/#visit">Your visit</a>
+          <a href="/eyewear">Eyewear</a>
           <a href="/blog">Blog</a>
         </nav>
         <a className="button" href="/#visit">Plan a visit</a>

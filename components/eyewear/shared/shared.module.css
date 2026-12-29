@@ -1,0 +1,24 @@
+.page { padding-block: 48px 72px; }
+.pageHeader { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 24px; margin-bottom: 28px; }
+.pageHeader h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.1; margin-bottom: 8px; }
+.lead { color: var(--muted); max-width: 60ch; margin-bottom: 0; }
+.grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; list-style: none; margin: 0; padding: 0; }
+.grid > li { display: flex; flex-direction: column; min-width: 0; }
+.grid > li > article { flex: 1; }
+@media (min-width: 641px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 961px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.count { color: var(--muted); font-weight: 700; margin-block: 0 16px; }
+.empty { background: var(--paper); border: 1px dashed var(--line); border-radius: 8px; padding: 36px 24px; text-align: center; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.link { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 700; text-underline-offset: 3px; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 8px 16px; border-radius: 6px; border: 1px solid var(--green); background: transparent; color: var(--green); font-weight: 700; font-size: .9rem; cursor: pointer; }
+.button:hover { background: var(--light-green); color: var(--ink); }
+.button[aria-pressed="true"] { background: var(--green); color: #fff; }
+.button[aria-pressed="true"]:hover { background: #1d4134; }
+.button:disabled { opacity: .5; cursor: default; }
+.button:disabled:hover { background: transparent; color: var(--green); }
+.indicator { display: inline-block; margin-bottom: 8px; padding: 2px 10px; border-radius: 999px; background: var(--accent); color: var(--ink); font-size: .78rem; font-weight: 700; }
+.compare { min-width: 0; }
+.limit { margin: 8px 0 0; max-width: 28ch; font-size: .85rem; color: var(--ink); }
+.limit:empty { margin: 0; }
+.limitLink { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 700; }
